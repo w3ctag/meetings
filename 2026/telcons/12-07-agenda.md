@@ -7,12 +7,12 @@ If you would like to add an item to the agenda or volunteer to scribe please ope
 
 ## Pacific Breakout (Asia / Australia / West America) - [2026-12-07](https://www.timeanddate.com/worldclock/converter.html?iso=20261207T220000&p1=224&p2=43&p3=136&p4=195&p5=33&p6=248&p7=240)
 
-* [design-reviews#1224: Incubation: Lightweight and Conditional Tracing for long animation frame timing API](https://tag-github-bot.w3.org/gh/w3ctag/design-reviews/1224) ([Github](https://github.com/w3ctag/design-reviews/issues/1224)) - @jyasskin, @hlflanagan, @xiaochengh
 * [design-reviews#1251: Other Spec Review: JS Self-Profiling Markers (ProfilerSample.marker)](https://tag-github-bot.w3.org/gh/w3ctag/design-reviews/1251) ([Github](https://github.com/w3ctag/design-reviews/issues/1251)) - @jugglinmike, @marcoscaceres, @bkardell
 * [design-principles#619: Question: can we better define the intention of the "disable scripting" user preference ](https://github.com/w3ctag/design-principles/issues/619) - @marcoscaceres
 * [design-reviews#1314: WG Revision: Web Application Manifest](https://tag-github-bot.w3.org/gh/w3ctag/design-reviews/1314) ([Github](https://github.com/w3ctag/design-reviews/issues/1314)) - @hlflanagan
 * [design-reviews#1312: Rename "Other Spec Review" to "Browser Implementation Review"](https://tag-github-bot.w3.org/gh/w3ctag/design-reviews/1312) ([Github](https://github.com/w3ctag/design-reviews/pull/1312)) - @jyasskin
 * [design-principles#635: Added a section on how to read the document](https://github.com/w3ctag/design-principles/pull/635) - @bkardell, @jyasskin
+
 
 ## Atlantic Breakout (America / Europe) - [2026-12-08](https://www.timeanddate.com/worldclock/converter.html?iso=20261208T140000&p1=224&p2=43&p3=136&p4=195&p5=33&p6=248&p7=240)
 
@@ -22,7 +22,6 @@ If you would like to add an item to the agenda or volunteer to scribe please ope
 * [design-reviews#1316: Other Spec Review: local+ prefix for URI schemes](https://tag-github-bot.w3.org/gh/w3ctag/design-reviews/1316) ([Github](https://github.com/w3ctag/design-reviews/issues/1316)) - @hlflanagan
 * [design-reviews#1246: WG New Spec: Additional Windowing Controls](https://tag-github-bot.w3.org/gh/w3ctag/design-reviews/1246) ([Github](https://github.com/w3ctag/design-reviews/issues/1246)) - @jugglinmike, @bkardell
 * [design-reviews#1293: Other Spec Review: WebAuthn Cross-Device Fallback URL Extension](https://tag-github-bot.w3.org/gh/w3ctag/design-reviews/1293) ([Github](https://github.com/w3ctag/design-reviews/issues/1293)) - @toreini, @hlflanagan
-* [design-reviews#1202: Question: Could the TAG help define "The Web Platform" vs "The Web" or some other useful distinctions?](https://tag-github-bot.w3.org/gh/w3ctag/design-reviews/1202) ([Github](https://github.com/w3ctag/design-reviews/issues/1202)) - @jyasskin, @ylafon, @bkardell, @hadleybeeman
 * [design-reviews#1237: Other Spec Review: CSS Image Animation](https://tag-github-bot.w3.org/gh/w3ctag/design-reviews/1237) ([Github](https://github.com/w3ctag/design-reviews/issues/1237)) - @bkardell, @matatk
 * [design-reviews#1218: Media Capture Capability Elements  (part of PEPC)](https://tag-github-bot.w3.org/gh/w3ctag/design-reviews/1218) ([Github](https://github.com/w3ctag/design-reviews/issues/1218)) - @jugglinmike, @toreini
 * [design-reviews#1229: WG New Spec: Attribution](https://tag-github-bot.w3.org/gh/w3ctag/design-reviews/1229) ([Github](https://github.com/w3ctag/design-reviews/issues/1229)) - @bkardell, @toreini, @hlflanagan
